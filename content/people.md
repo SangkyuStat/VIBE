@@ -24,7 +24,7 @@ How to edit this file (these notes do not show on the site)
 - name ko: 이상규
 - role ko: 건국대학교 응용통계학과 조교수
 - experience: Pre/Postdoctoral Fellow, National Cancer Institute (NIH)
-- experience ko: 미국 국립암연구소(NIH) Pre/Postdoctoral Fellow
+- experience ko: 미국 국립암연구소(NCI/NIH) 박사 전/후 연구원
 - degree:
   - Ph.D. in Statistics, Michigan State University
   - B.A. and M.A. in Statistics, Konkuk University
