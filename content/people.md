@@ -113,6 +113,17 @@ How to edit this file (these notes do not show on the site)
 - github:
 - linkedin:
 
+### Dayeon Lee
+- role: Undergraduate Researcher
+- name ko: 이다연
+- interests:
+- about:
+- photo:
+- email:
+- scholar:
+- github:
+- linkedin:
+
 ## Alumni
 
 <!-- Example:
